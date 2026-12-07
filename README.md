@@ -1,6 +1,6 @@
 # HisabNikash — public distribution bundle
 
-This directory is the complete allowlist for the separate public repository `mdnhsiam/hisabNikash-public`: these static pages, stylesheet, brand logo, this README and `.nojekyll`. The existing source repository/history stays private. No APK is included until owner signing and device acceptance are complete. No production download is claimed.
+This directory is the complete allowlist for the separate public repository `mdnhsiam/hisabNikash-public`: these static pages, stylesheet, brand logo, this README and `.nojekyll`. The existing source repository/history stays private. Version 0.1.11 is prepared but no APK is included until owner signing and device acceptance are complete. No production download is claimed.
 
 Core app use is free, offline and has no ads/subscription. Current public candidate offers local encrypted folder backup and readable PDF export. Public Google Drive is unavailable until production OAuth/certificate/provider testing is complete. A user's document provider may have its own storage/charges; this app buys nothing for them.
 
