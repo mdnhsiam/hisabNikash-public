@@ -1,6 +1,6 @@
 # HisabNikash — public distribution bundle
 
-The free [HisabNikash 0.1.11 public preview](https://github.com/mdnhsiam/hisabNikash-public/releases/tag/v0.1.11) is available on GitHub Releases. Read the release's backup and restore instructions before replacing an older installation. It uses a new release signing key.
+The free [HisabNikash 0.1.12 public preview](https://github.com/mdnhsiam/hisabNikash-public/releases/tag/v0.1.12) is available on GitHub Releases. Read the release's backup and restore instructions before replacing an older installation. It uses the owner's permanent release signing key.
 
 This repository hosts public distribution files and the information site. The source code stays in the separate private repository.
 
@@ -10,7 +10,7 @@ Core app use is free, offline and has no ads/subscription. Current public candid
 
 Latest prepared app:0.1.10/code11. Local debug214/release215 JVM tests, both lint/build variants and APK alignment checks passed. Reports/statements load on demand; calculations/sorting use a worker dispatcher; immutable transaction filters reuse results. Phone performance is unmeasured.
 
-The owner confirmed that a permanent release key has not yet been created. There is no public installable production APK or public download link. The debug test APK is not being uploaded as production. Keep one prominent latest-download link here after a signed artifact is verified; preserve normal version/update identity. Never upload private app source/history or signing material.
+The v0.1.12 APK is a signed personal public preview. Keep one prominent latest-download link here and preserve the signing identity for future updates. Never upload private app source/history or signing material.
 
 GitHub public releases can distribute the final APK; GitHub Pages can host these static information pages under GitHub Free within service limits. Keep APKs in release assets, not Pages/source history. No paid domain, paid Actions, server, card or billing linkage is needed for this path. Play/Android full-distribution registration is not included because it costs money. Country/device sideload requirements may still apply.
 
