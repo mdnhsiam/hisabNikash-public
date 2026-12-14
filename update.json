@@ -1,8 +1,8 @@
 {
   "package": "com.hisabnikash.app",
-  "versionCode": 13,
-  "versionName": "0.1.12",
-  "apkUrl": "https://github.com/mdnhsiam/hisabNikash-public/raw/main/HisabNikash-0.1.12-release.apk",
-  "releaseUrl": "https://github.com/mdnhsiam/hisabNikash-public/commits/main",
-  "sha256": "18858db0603cb11d592ab2f76cab18b5b210711444e64625802dd57960a69ee9"
+  "versionCode": 14,
+  "versionName": "0.1.13",
+  "apkUrl": "https://github.com/mdnhsiam/hisabNikash-public/releases/download/v0.1.13/HisabNikash-0.1.13-release.apk",
+  "releaseUrl": "https://github.com/mdnhsiam/hisabNikash-public/releases/tag/v0.1.13",
+  "sha256": "4cfcb2a4a8631ac8c9b72ab8089c0b38b1e7afc9b08370e35b0945bbbd480997"
 }
